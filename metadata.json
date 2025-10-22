@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of APP Đổi Nhân Vật",
+  "description": "Một ứng dụng web chuyên nghiệp để phân tích 10 cảnh hình ảnh liên tiếp bằng Gemini, trả về kết quả chi tiết dưới dạng bảng Markdown.",
+  "requestFramePermissions": []
+}
